@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>https://doratheexplora.labubu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div id="scoreDisplay" class="scoreDisplay">P1: 0 | P2: 0</div>
+  <div id="scoreProzent1" class="scoreProzent1">P1:</div>
+  <div id="scoreProzent2" class="scoreProzent2">P2:</div>
+
+  <div class="gameField" id="gameField">
+    
+    <div class="gameFieldOutline" id="gameFieldOutline">
+      
+      <button id="startButton" class="button-30" role="button" onclick="startGame()">Start Game</button>
+      <div class="vl"></div>
+      <div class="v2"></div>
+      <div id="rules" class="rules">
+        Spieler_1: W:🔼 S:🔽 D:💢
+        <p>--------------------------</p>
+        <p>Spieler_2: O:🔼 L:🔽 Ö:💢</p>
+      </div>
+      <div class="v4"></div>
+      <div class="v3"></div>
+      <div class="v3"></div>
+      <div class="v3"></div>
+      <span id="player1" class='player1'>
+        <div class="player1Div"></div>
+      </span>
+      <span id="player2" class='player2'>
+        <div class="player2Div"></div>
+      </span>
+    </div> 
+  </div>
+  
+  <input style="width: 225px;" id="maxScoreInput" type="number" placeholder="Maximale Punktzahl (leer = endlos)">
+  <button onclick="location.reload()">Restart</button>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
